@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2d0202" />
+      <stop offset="100%" stop-color="#1a0202" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg3)" />
+  
+  <!-- Abstract healing rays / sunrise concept -->
+  <circle cx="400" cy="400" r="150" fill="none" stroke="#D4AF37" stroke-opacity="0.2" stroke-width="4"/>
+  <circle cx="400" cy="400" r="200" fill="none" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="2"/>
+  <circle cx="400" cy="400" r="250" fill="none" stroke="#D4AF37" stroke-opacity="0.05" stroke-width="1"/>
+  
+  <path d="M 400 400 L 250 200" fill="none" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="2"/>
+  <path d="M 400 400 L 320 150" fill="none" stroke="#D4AF37" stroke-opacity="0.15" stroke-width="2"/>
+  <path d="M 400 400 L 400 120" fill="none" stroke="#D4AF37" stroke-opacity="0.2" stroke-width="3"/>
+  <path d="M 400 400 L 480 150" fill="none" stroke="#D4AF37" stroke-opacity="0.15" stroke-width="2"/>
+  <path d="M 400 400 L 550 200" fill="none" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="2"/>
+</svg>

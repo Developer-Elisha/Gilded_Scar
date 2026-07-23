@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a0202" />
+      <stop offset="100%" stop-color="#3a0303" />
+    </linearGradient>
+    <linearGradient id="pathGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg2)" />
+  
+  <!-- Perspective path -->
+  <path d="M 200 400 L 350 150 L 450 150 L 600 400 Z" fill="url(#pathGrad)" />
+  
+  <!-- Glowing door/exit at the end of the path -->
+  <rect x="370" y="90" width="60" height="90" rx="2" fill="#D4AF37" fill-opacity="0.1" stroke="#D4AF37" stroke-opacity="0.8" stroke-width="2" />
+  <rect x="370" y="90" width="60" height="90" rx="2" fill="none" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="10" filter="blur(5px)" />
+  
+  <!-- Abstract lines indicating movement/speed -->
+  <path d="M 150 350 L 300 200" fill="none" stroke="#ff4444" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 650 320 L 500 170" fill="none" stroke="#ff4444" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 250 250 L 320 180" fill="none" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round"/>
+  <path d="M 550 280 L 480 210" fill="none" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="1" stroke-linecap="round"/>
+</svg>

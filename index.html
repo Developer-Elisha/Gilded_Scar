@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gilded Scar - Trauma Support & Recovery</title>
+    <meta name="description" content="A professional, secure, and compassionate trauma support platform offering resources for mental health, harassment, violence, and relationship recovery.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpeg" href="logo.jpeg">
+</head>
+<body>
+    <!-- Abstract Background Shapes -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Safety Feature: Quick Exit Fixed Button -->
+    <button class="fixed-quick-exit" id="quickExitBtn" title="Immediately exit this site and clear history">
+        Emergency Exit
+    </button>
+
+    <!-- Modal for Quick Help -->
+    <div class="modal-overlay" id="helpModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModalBtn">&times;</button>
+            <h3 style="color: var(--accent-gold);">Request Urgent Support</h3>
+            <p style="margin-bottom: 1.5rem;">Please provide minimal details so we can reach out securely. Our team will contact you shortly.</p>
+            <form id="quickHelpForm">
+                <div class="form-group">
+                    <label for="safeContact">Safe Contact Method (Email or Phone)</label>
+                    <input type="text" id="safeContact" class="form-control" required placeholder="How should we reach you?">
+                </div>
+                <div class="form-group">
+                    <label for="briefProblem">Brief Description (Optional)</label>
+                    <textarea id="briefProblem" class="form-control" rows="3" placeholder="What kind of support do you need?"></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%;">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo-container">
+            <img src="logo.jpeg" alt="The Gilded Scar Logo" class="brand-logo">
+            <h1>The Gilded Scar</h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#topics">Educational Topics</a></li>
+                <li><a href="#submit-story">Share Story</a></li>
+                <li><a href="#case-studies">Success Stories</a></li>
+                <li><a href="#safety-tips">Safety Tips</a></li>
+            </ul>
+        </nav>
+        <button class="btn-primary btn-help" id="openModalBtn">Quick Support</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Healing Begins Here</h2>
+        <p>A secure, compassionate space dedicated to helping survivors of trauma, violence, and harassment find their path to recovery.</p>
+        <a href="#topics" class="btn-primary" style="font-size: 1.1rem; padding: 12px 24px;">Explore Resources</a>
+    </section>
+
+    <!-- Content Modules: Educational Topics -->
+    <section id="topics" class="section-container">
+        <h2 class="section-title">Understanding & Overcoming Trauma</h2>
+        <div class="edu-grid">
+            
+            <!-- Mental Health & Relationships -->
+            <article class="edu-card">
+                <img src="mental_health.png" alt="Mental Health Concept" class="card-img">
+                <h3>Mental Health & Relationships</h3>
+                <p><strong>What it is:</strong> Emotional and psychological strain resulting from toxic or manipulative interpersonal dynamics.</p>
+                <h4>Problems Faced</h4>
+                <ul>
+                    <li>Gaslighting and loss of reality</li>
+                    <li>Severe anxiety and depression</li>
+                    <li>Isolation from friends and family</li>
+                </ul>
+                <h4>How to Stop it in Real-time</h4>
+                <ul>
+                    <li>Establish firm, non-negotiable boundaries</li>
+                    <li>Practice the "grey rock" method during conflicts</li>
+                    <li>Document incidents of abuse privately</li>
+                </ul>
+                <h4>Recovery Steps</h4>
+                <ul>
+                    <li>Seek trauma-informed therapy</li>
+                    <li>Rebuild your support network</li>
+                    <li>Focus on self-compassion and identity reclamation</li>
+                </ul>
+            </article>
+
+            <!-- Childhood Violence & General Violence -->
+            <article class="edu-card">
+                <img src="violence.png" alt="Escaping Violence Concept" class="card-img">
+                <h3>Childhood & General Violence</h3>
+                <p><strong>What it is:</strong> Physical, emotional, or psychological harm inflicted upon minors, or violence experienced in general settings.</p>
+                <h4>Problems Faced</h4>
+                <ul>
+                    <li>Complex PTSD and hypervigilance</li>
+                    <li>Difficulty trusting others</li>
+                    <li>Chronic physical pain or tension</li>
+                </ul>
+                <h4>How to Stop it in Real-time</h4>
+                <ul>
+                    <li>Identify physical escape routes immediately</li>
+                    <li>Use discreet distress signals or apps</li>
+                    <li>Do not engage or escalate; focus on surviving</li>
+                </ul>
+                <h4>Recovery Steps</h4>
+                <ul>
+                    <li>Engage in somatic experiencing therapy</li>
+                    <li>Join specialized survivor support groups</li>
+                    <li>Gradually rebuild a sense of physical safety</li>
+                </ul>
+            </article>
+
+            <!-- Physical & Mental Harassment -->
+            <article class="edu-card">
+                <img src="harassment.png" alt="Harassment Concept" class="card-img">
+                <h3>Physical & Mental Harassment</h3>
+                <p><strong>What it is:</strong> Persistent, unwanted behaviors intended to intimidate, control, or harm an individual.</p>
+                <h4>Problems Faced</h4>
+                <ul>
+                    <li>Constant fear and paranoia</li>
+                    <li>Damage to reputation or career</li>
+                    <li>Sleep disturbances and panic attacks</li>
+                </ul>
+                <h4>How to Stop it in Real-time</h4>
+                <ul>
+                    <li>Tell the person clearly to stop, once, then disengage</li>
+                    <li>Save all evidence (texts, emails, voicemails)</li>
+                    <li>Change routines and strengthen digital security</li>
+                </ul>
+                <h4>Recovery Steps</h4>
+                <ul>
+                    <li>File formal reports or restraining orders if necessary</li>
+                    <li>Undergo cognitive behavioral therapy (CBT)</li>
+                    <li>Reclaim personal spaces and online presence</li>
+                </ul>
+            </article>
+
+            <!-- Rape & Relationship Issues -->
+            <article class="edu-card">
+                <img src="https://picsum.photos/seed/hope/800/400" alt="Recovery Concept" class="card-img">
+                <h3>Sexual Trauma & Intimate Partner Abuse</h3>
+                <p><strong>What it is:</strong> Non-consensual sexual contact or deep-rooted physical/emotional abuse from a romantic partner.</p>
+                <h4>Problems Faced</h4>
+                <ul>
+                    <li>Severe trauma, shame, and guilt</li>
+                    <li>Intimacy and boundary issues</li>
+                    <li>Physical injuries and ongoing health concerns</li>
+                </ul>
+                <h4>How to Stop it in Real-time</h4>
+                <ul>
+                    <li>Prioritize immediate physical safety and escape</li>
+                    <li>Seek emergency medical attention/rape kit</li>
+                    <li>Contact a specialized crisis hotline immediately</li>
+                </ul>
+                <h4>Recovery Steps</h4>
+                <ul>
+                    <li>Work with a sexual assault counselor</li>
+                    <li>Understand that the blame lies solely with the abuser</li>
+                    <li>Take recovery at your own absolute pace</li>
+                </ul>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Story Submission Portal -->
+    <section id="submit-story" class="section-container alt-bg">
+        <div class="form-container">
+            <h2 class="section-title" style="margin-bottom: 1rem;">Share Your Story</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Your voice matters. Share your experience securely to help others feel less alone.</p>
+            <form id="storyForm">
+                <div class="form-group">
+                    <label for="storyAlias">Alias / First Name (Optional)</label>
+                    <input type="text" id="storyAlias" class="form-control" placeholder="Keep it anonymous if you prefer">
+                </div>
+                <div class="form-group">
+                    <label for="storyCategory">Category of Experience</label>
+                    <select id="storyCategory" class="form-control">
+                        <option value="mental-health">Mental Health & Relationships</option>
+                        <option value="violence">Childhood & General Violence</option>
+                        <option value="harassment">Physical & Mental Harassment</option>
+                        <option value="sexual-trauma">Sexual Trauma & Relationship Issues</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="storyContent">Your Story</label>
+                    <textarea id="storyContent" class="form-control" rows="6" required placeholder="Share what you feel comfortable sharing..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Submit Story Securely</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Case Studies / Success Stories -->
+    <section id="case-studies" class="section-container">
+        <h2 class="section-title">Success Stories & Recovery</h2>
+        <div class="disclaimer">
+            <p><strong>Disclaimer:</strong> All stories shared below are published with prior and explicit client consent. Your privacy is our utmost priority; no information is ever shared without permission.</p>
+        </div>
+        
+        <div class="case-studies-filter">
+            <button class="filter-btn active" data-filter="all">All Stories</button>
+            <button class="filter-btn" data-filter="mental-health">Mental Health</button>
+            <button class="filter-btn" data-filter="harassment">Harassment</button>
+            <button class="filter-btn" data-filter="violence">Violence</button>
+        </div>
+
+        <div class="edu-grid" id="caseStudiesGrid">
+            <!-- Populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Safety Tips Section -->
+    <section id="safety-tips" class="section-container alt-bg">
+        <h2 class="section-title">How to Stay Safe</h2>
+        <div class="edu-grid" style="grid-template-columns: 1fr 1fr;">
+            <div class="edu-card" style="border-left-color: var(--danger);">
+                <img src="digital_security.svg" alt="Digital Security Concept" class="card-img">
+                <h3 style="color: var(--danger);">Digital Security</h3>
+                <ul>
+                    <li>Always use private browsing or incognito mode.</li>
+                    <li>Regularly clear your browser history and cache.</li>
+                    <li>Change passwords frequently and do not save them in browsers.</li>
+                    <li>Use the "Emergency Exit" button if someone enters the room.</li>
+                </ul>
+            </div>
+            <div class="edu-card" style="border-left-color: var(--danger);">
+                <img src="physical_safety.svg" alt="Physical Escape Route Concept" class="card-img">
+                <h3 style="color: var(--danger);">Physical Safety</h3>
+                <ul>
+                    <li>Keep a charged phone accessible at all times.</li>
+                    <li>Establish a "safe word" with trusted friends or neighbors.</li>
+                    <li>Pack an emergency bag with essentials (ID, cash, keys).</li>
+                    <li>Plan and practice an escape route from your home.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews / Testimonials -->
+    <section id="reviews" class="section-container">
+        <h2 class="section-title">Voices of Healing</h2>
+        <div class="edu-grid" id="reviewsGrid">
+            <!-- Static Reviews -->
+            <div class="edu-card glow-card">
+                <img src="https://ui-avatars.com/api/?name=Anonymous&background=2d0202&color=D4AF37&size=128&rounded=true" alt="Anonymous Review" class="review-img">
+                <p><em>"This platform gave me the tools to recognize the gaslighting I was enduring. The escape strategies literally saved my life."</em></p>
+                <h4 style="text-align: right; margin-top: 1rem;">- Anonymous</h4>
+            </div>
+            <div class="edu-card glow-card">
+                <img src="https://ui-avatars.com/api/?name=Sarah+M&background=2d0202&color=EBE1C9&size=128&rounded=true" alt="Sarah M. Review" class="review-img">
+                <p><em>"Finding a community that understood the deep scars of childhood violence helped me finally seek professional therapy."</em></p>
+                <h4 style="text-align: right; margin-top: 1rem;">- Sarah M.</h4>
+            </div>
+            <div class="edu-card glow-card">
+                <img src="https://ui-avatars.com/api/?name=J+D&background=D4AF37&color=1a0202&size=128&rounded=true" alt="J.D. Review" class="review-img">
+                <p><em>"The practical advice on dealing with stalkers was incredible. I reclaimed my online presence without fear."</em></p>
+                <h4 style="text-align: right; margin-top: 1rem;">- J.D.</h4>
+            </div>
+            <div class="edu-card glow-card">
+                <img src="https://ui-avatars.com/api/?name=Elena+R&background=2d0202&color=ff4444&size=128&rounded=true" alt="Elena R. Review" class="review-img">
+                <p><em>"I didn't know how to leave safely. The resources here mapped it out step-by-step. I am finally free."</em></p>
+                <h4 style="text-align: right; margin-top: 1rem;">- Elena R.</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2 style="color: var(--accent-gold); margin-bottom: 1rem;">The Gilded Scar</h2>
+        <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Dedicated to providing trauma-informed resources and empowering survivors worldwide.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Crisis Hotlines</a>
+        </div>
+        <p style="margin-top: 2rem; font-size: 0.8rem; color: var(--text-muted);">&copy; 2026 The Gilded Scar. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
